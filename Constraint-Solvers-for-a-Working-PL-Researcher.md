@@ -1,0 +1,4 @@
+One of the top cited papers in our field - with 6900 citations on Google Scholar at the time of writing - is a *four-page* TACAS'08 *tool paper* by 
+Leonardo De Moura and Nikolaj Bjørner, entitled [Z3: An efficient SMT solver](https://link.springer.com/chapter/10.1007/978-3-540-78800-3_24). 
+
+In the past 20 years, SAT and SMT solvers evolved from a niche topic in automated reasoning to [the workhorse and the hammer](https://twitter.com/polikarn/status/1131595041045008385) of programming languages and formal methods. These solvers power everything from [program analysis](https://klee.github.io/) and [verification](https://github.com/dafny-lang/dafny), to [program synthesis](https://link.springer.com/article/10.1007%2Fs10009-012-0249-7) and [optimization](https://github.com/google/souper), to more innovative applications like [network configuration synthesis](todo), [biological modeling](todo), and [architecture](todo).
