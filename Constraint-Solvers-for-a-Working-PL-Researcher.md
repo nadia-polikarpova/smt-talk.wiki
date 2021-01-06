@@ -13,13 +13,16 @@ Popular solvers are Z3, CVC4, Yices, Boolector. Share a common format: SMT-Lib. 
 
 ### SMT solvers for PL tasks
 
-In the rest of the post I want to focus on how to use SMT solvers for three common PL tasks of increasing complexity: constraint programming, program verification, and program synthesis. To keep this manageable, we will apply this to a single programming problem: array partitioning.
+In the rest of the post I want to focus on how to use SMT solvers for three common PL tasks of increasing complexity: constraint programming, program verification, and program synthesis. There are great more general and comprehensive Z3 tutorials [here](https://rise4fun.com/z3/tutorial) and [here](https://github.com/philzook58/z3_tutorial_2020).
+
+To keep this manageable, we will apply this to a single programming problem: array partitioning.
 
 
 ### Problem: Array Partitioning
 
-[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-8.png|alt=partition array of size 8 into 4 sub-ranges]]
+<img src="https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-8.png" height=150>
 
-[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-wrong.png|alt=partition array of size 10 into 4 sub-ranges (unevenly)]]
 
-[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-correct.png|alt=partition array of size 10 into 4 sub-ranges (evenly)]]
+<img src="https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-wrong.png" height=150>
+
+<img src="https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-correct.png" height=150>
