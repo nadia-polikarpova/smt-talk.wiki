@@ -11,6 +11,15 @@ How they work is fascinating (give link), but we are not going to discuss this h
 
 Popular solvers are Z3, CVC4, Yices, Boolector. Share a common format: SMT-Lib. In addition, each solver has a set of language bindings, which makes communicating with a solver faster and more convenient. There's also a competition. In the rest of this blog I will use Z3 through its Python bindings because they are very nice.
 
-## SMT solvers for PL tasks
+### SMT solvers for PL tasks
 
 In the rest of the post I want to focus on how to use SMT solvers for three common PL tasks of increasing complexity: constraint programming, program verification, and program synthesis. To keep this manageable, we will apply this to a single programming problem: array partitioning.
+
+
+### Problem: Array Partitioning
+
+[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-8.png|alt=partition array of size 8 into 4 sub-ranges]]
+
+[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-wrong.png|alt=partition array of size 10 into 4 sub-ranges (unevenly)]]
+
+[[https://github.com/nadia-polikarpova/smt-talk/blob/master/img/partition-10-correct.png|alt=partition array of size 10 into 4 sub-ranges (evenly)]]
